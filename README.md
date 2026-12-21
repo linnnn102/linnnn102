@@ -5,8 +5,6 @@
 
 M.S. Computer Software Engineering at Northeastern University, in Boston. I build systems where the model is one component and the engineering around it does the rest: local LLM pipelines, agentic tool-calling, retrieval grounded in real taxonomies. Three years as a data engineer before grad school, then GPU software as a Software Developer Intern at NVIDIA. I co-authored *Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks*, accepted at ICLR 2026.
 
-Full experience, research, and education → **[linnnn102.github.io](https://linnnn102.github.io/)**
-
 ---
 
 [![★ RaGuard — a vulnerability copilot that never leaves your machine](assets/star-raguard.svg)](https://github.com/linnnn102/RaGuard)
